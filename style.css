@@ -1,0 +1,92 @@
+:root {
+  --green: hsl(75, 94%, 57%);
+  --white: hsl(0, 0%, 100%);
+
+  --grey-700: hsl(0, 0%, 20%);
+  --grey-800: hsl(0, 0%, 12%);
+  --grey-900: hsl(0, 0%, 8%);
+}
+body {
+  background-color: var(--grey-900);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  font-family: 'Inter', sans-serif;
+  padding: 0;
+  height: 100vh;
+
+  
+}
+.card {
+  width: 250px;
+  max-width: 90%; /* karta se zmenší na mobilu */
+  background-color: var(--grey-800);
+  height: auto;
+  padding: 20px;
+  border-radius: 10px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+.card__img {
+  width: 80px;
+  border-radius: 50%;
+}
+.author {
+  
+  color: white;
+  width: 300px;
+  font-size: 20px;
+  margin-bottom: 5px;
+}
+.country {
+  
+  color: var(--green);
+  font-size: 12px;
+}
+.description {
+  
+  color: var(--white);
+  width: 300px;
+  font-size: 12px;
+  margin-top: 10px;
+  margin-bottom: 10px;
+}
+.allbuttons {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.buttons {
+  background-color: var(--grey-700);
+  border: none;
+  color: white;
+  width: 230px;
+  padding: 10px;
+  font-family: 'Inter', sans-serif;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: 0.15s;
+}
+.buttons:hover{
+  background-color: var(--green);
+  color: black;
+}
+.attribution {
+margin-top: 10px;
+color: white;
+
+}
+  @media (max-width: 500px) {
+    .card,
+    .buttons,
+    .attribution {
+      padding: 10px 10px;
+    }
+    .button {
+      width: 100%;
+    }
+      }
